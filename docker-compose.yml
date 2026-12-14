@@ -55,6 +55,11 @@ services:
       CHECK_TIMEOUT: ${CHECK_TIMEOUT:-PT2M}
       TIMEOUT_SCAN_EVERY: ${TIMEOUT_SCAN_EVERY:-PT15S}
       SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-default}
+      # Simulator settings, used only with SPRING_PROFILES_ACTIVE=simulator
+      SIM_MIN_DELAY: ${SIM_MIN_DELAY:-PT0.5S}
+      SIM_MAX_DELAY: ${SIM_MAX_DELAY:-PT5S}
+      SIM_FAIL_PROBABILITY: ${SIM_FAIL_PROBABILITY:-0.1}
+      SIM_SILENT_PROBABILITY: ${SIM_SILENT_PROBABILITY:-0.1}
     depends_on:
       kafka:
         condition: service_healthy
