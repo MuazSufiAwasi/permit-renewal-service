@@ -1,5 +1,7 @@
 # Permit Renewal Service
 
+[![CI](https://github.com/MuazSufiAwasi/permit-renewal-service/actions/workflows/ci.yml/badge.svg)](https://github.com/MuazSufiAwasi/permit-renewal-service/actions/workflows/ci.yml)
+
 A permit-renewal workflow where approval depends on several independent checks answered over Kafka. A renewal stays **pending** until every required check has replied, is approved or rejected from the combined result, and is routed to **manual review** if any check does not answer in time.
 
 ## The problem this solves
