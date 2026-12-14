@@ -1,0 +1,8 @@
+# Active with SPRING_PROFILES_ACTIVE=simulator. Answers check requests in-process so the
+# whole flow runs without real check workers.
+renewal:
+  simulator:
+    min-delay: ${SIM_MIN_DELAY:PT0.5S}
+    max-delay: ${SIM_MAX_DELAY:PT5S}
+    fail-probability: ${SIM_FAIL_PROBABILITY:0.1}
+    silent-probability: ${SIM_SILENT_PROBABILITY:0.1}
